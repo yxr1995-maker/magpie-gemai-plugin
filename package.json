@@ -1,0 +1,45 @@
+{
+  "name": "opencode-gemai-auth",
+  "version": "0.1.0",
+  "description": "Magpie / OpenCode provider plugin for 哈基米API站 (api.gemai.cc) with persistent browser login, model catalog, balance tracking, and daily auto check-in.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "gemai",
+    "new-api"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yxr1995-maker/magpie-gemai-plugin.git"
+  },
+  "homepage": "https://github.com/yxr1995-maker/magpie-gemai-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/yxr1995-maker/magpie-gemai-plugin/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "magpie": {
+    "name": "哈基米API (GemAI)",
+    "summary": {
+      "zh": "支持浏览器持久登录、模型目录、余额查询与每日自动打卡的 api.gemai.cc (New API) 插件",
+      "en": "api.gemai.cc (New API) provider plugin with persistent browser login, model catalog, balance tracking, and daily auto check-in"
+    },
+    "maxConcurrency": 6
+  }
+}
